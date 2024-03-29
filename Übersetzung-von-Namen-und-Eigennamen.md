@@ -11,7 +11,7 @@
 | Summit Farm             | Gipfel-Hof             |                                                                                                     |        |
 | Heaps Convenience Store |                        |                                                                                                     |        |
 | Amethyne Mansion        | Amethyne Anwesen       |                                                                                                     |        |
-| Bladebane Residence     | Bladebane Wohnsitz     | (Jetzt erst aufgefallen das es der Nachname der dort lebenden Familie ist, "Klingenbann" einzudeutschen, wäre dann wohl komisch) |        |
+| Bladebane Residence     | Bladebane Wohnsitz     | (Mir ist jetzt erst aufgefallen, dass es der Nachname der dort lebenden Familie ist, es mit "Klingenbann" einzudeutschen, wäre dann wohl komisch) |        |
 | Daniels Residence       | Daniels Wohnsitz       |                                                                                                     |        |
 | Liden Residence         | Liden Wohnsitz         |                                                                                                     |        |
 | Rivera Residence        | Rivera Wohnsitz        |                                                                                                     |        |
