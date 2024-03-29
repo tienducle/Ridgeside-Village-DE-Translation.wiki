@@ -15,4 +15,4 @@
 | Daniels Residence       | Wohnsitz der Daniels   |                                                                                                     |        |
 | Liden Residence         | Liden Wohnsitz         |                                                                                                     |        |
 | Rivera Residence        | Rivera Wohnsitz        |                                                                                                     |        |
-| Odd Jobs                | Aushilfsjobs           | Alternativ "Gelegenheitsjobs" oder Arbeiten                                                                                         |        |
+| Odd Jobs                | Aushilfsjobs           | Alternativ "Gelegenheitsjobs" bzw. "Hilfsarbeiten"                                                                                         |        |
